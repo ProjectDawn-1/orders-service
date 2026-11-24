@@ -30,3 +30,4 @@ SQL_ECHO=1 uvicorn app.main:app # log every SQL statement
 
 - `pytest -q` must pass, including `tests/golden/` (mobile contract) and `tests/test_query_budget.py`.
 - Schema changes need an Alembic migration; `alembic check` must report no new operations.
+- Run `python scripts/premerge.py` (or the **premerge** run configuration) and paste its output into the PR. It checks all of the above on scratch databases.
