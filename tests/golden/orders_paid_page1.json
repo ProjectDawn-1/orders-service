@@ -58,6 +58,7 @@
       ],
       "subtotal_cents": 8000,
       "paid_cents": 8000,
+      "refunded_cents": 0,
       "balance_cents": 0
     },
     {
@@ -110,6 +111,7 @@
       ],
       "subtotal_cents": 11000,
       "paid_cents": 11000,
+      "refunded_cents": 0,
       "balance_cents": 0
     },
     {
@@ -155,6 +157,7 @@
       ],
       "subtotal_cents": 2000,
       "paid_cents": 2000,
+      "refunded_cents": 0,
       "balance_cents": 0
     },
     {
@@ -205,6 +208,7 @@
       ],
       "subtotal_cents": 3000,
       "paid_cents": 3000,
+      "refunded_cents": 0,
       "balance_cents": 0
     },
     {
@@ -271,6 +275,7 @@
       ],
       "subtotal_cents": 40000,
       "paid_cents": 40000,
+      "refunded_cents": 0,
       "balance_cents": 0
     },
     {
@@ -337,6 +342,7 @@
       ],
       "subtotal_cents": 30000,
       "paid_cents": 30000,
+      "refunded_cents": 0,
       "balance_cents": 0
     },
     {
@@ -401,6 +407,7 @@
       ],
       "subtotal_cents": 20000,
       "paid_cents": 20000,
+      "refunded_cents": 0,
       "balance_cents": 0
     },
     {
@@ -460,6 +467,7 @@
       ],
       "subtotal_cents": 26000,
       "paid_cents": 26000,
+      "refunded_cents": 0,
       "balance_cents": 0
     },
     {
@@ -512,6 +520,7 @@
       ],
       "subtotal_cents": 8000,
       "paid_cents": 8000,
+      "refunded_cents": 0,
       "balance_cents": 0
     },
     {
@@ -569,6 +578,7 @@
       ],
       "subtotal_cents": 11000,
       "paid_cents": 11000,
+      "refunded_cents": 0,
       "balance_cents": 0
     }
   ]
