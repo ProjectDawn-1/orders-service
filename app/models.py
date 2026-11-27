@@ -43,6 +43,7 @@ class Order(Base):
     items: Mapped[list["OrderItem"]] = relationship(back_populates="order", order_by="OrderItem.id")
     payments: Mapped[list["Payment"]] = relationship(back_populates="order", order_by="Payment.id")
     events: Mapped[list["OrderEvent"]] = relationship(back_populates="order", order_by="OrderEvent.id")
+    refunds: Mapped[list["Refund"]] = relationship(back_populates="order", order_by="Refund.id")
 
 
 class OrderItem(Base):
@@ -82,3 +83,15 @@ class OrderEvent(Base):
     at: Mapped[datetime] = mapped_column(DateTime)
 
     order: Mapped[Order] = relationship(back_populates="events")
+
+
+class Refund(Base):
+    __tablename__ = "refunds"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    order_id: Mapped[int] = mapped_column(ForeignKey("orders.id"))
+    amount_cents: Mapped[int] = mapped_column(Integer)
+    reason: Mapped[str] = mapped_column(String(200))
+    created_at: Mapped[datetime] = mapped_column(DateTime)
+
+    order: Mapped[Order] = relationship(back_populates="refunds")
