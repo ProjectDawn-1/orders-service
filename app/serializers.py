@@ -13,7 +13,8 @@ def serialize_order(order: Order, lifetime_orders: int) -> dict:
         for item in order.items
     ]
     subtotal = sum(i["line_total_cents"] for i in items)
-    paid = sum(p.amount_cents for p in order.payments if p.status == "captured")
+    refunded = sum(r.amount_cents for r in order.refunds)
+    paid = sum(p.amount_cents for p in order.payments if p.status == "captured") - refunded
 
     return {
         "id": order.id,
@@ -35,5 +36,6 @@ def serialize_order(order: Order, lifetime_orders: int) -> dict:
         "timeline": [{"kind": e.kind, "at": e.at.isoformat()} for e in order.events],
         "subtotal_cents": subtotal,
         "paid_cents": paid,
+        "refunded_cents": refunded,
         "balance_cents": subtotal - paid,
     }
